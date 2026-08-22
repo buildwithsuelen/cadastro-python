@@ -10,7 +10,7 @@ Projeto desenvolvido para praticar lógica de programação com Python.
 ## 🚀 Como rodar
 
 1. Clone o repositório
-   git clone https://github.com/seu-usuario/cadastro-python.git
+   git clone https://github.com/buildwithsuelen/cadastro-python.git
 
 2. Entre na pasta
    cd cadastro-python
